@@ -1,0 +1,583 @@
+{
+  "students": [
+    {
+      "id": "101",
+      "name": "Carlos",
+      "active": true,
+      "grades": [
+        2.3,
+        4.3,
+        5
+      ],
+      "yearsOld": 15,
+      "color": "blue"
+    },
+    {
+      "id": "303",
+      "name": "Stephany",
+      "active": true,
+      "grades": [
+        3.3,
+        4,
+        3.8
+      ],
+      "yearsOld": 17,
+      "color": "pink"
+    },
+    {
+      "id": "505",
+      "name": "Jackson",
+      "active": false,
+      "grades": [
+        5,
+        5,
+        5
+      ],
+      "yearsOld": 15,
+      "color": "blue"
+    },
+    {
+      "id": "606",
+      "name": "Melissa",
+      "active": false,
+      "grades": [
+        3,
+        4,
+        5
+      ],
+      "yearsOld": 19,
+      "color": "yellow"
+    },
+    {
+      "id": "707",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "yellow"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "51d2",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "ed4b",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "907d"
+    },
+    {
+      "id": "58b8",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "627a"
+    },
+    {
+      "id": "1bbf",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "e09c"
+    },
+    {
+      "id": "49f0",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "1efb"
+    },
+    {
+      "id": "1086",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "365b"
+    },
+    {
+      "id": "b79f",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "5931",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "0bc2",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "a73a",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "f8c0",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "bd53",
+      "name": "niranjan",
+      "active": "true",
+      "yearsOld": "29",
+      "color": "white",
+      "grades": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "f334",
+      "name": "niranjan",
+      "active": "true",
+      "yearsOld": "29",
+      "color": "white",
+      "grades": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "f334",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranjan",
+      "active": "true",
+      "grades": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "808",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "4275",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "d2ef",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "8603",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "fc1b",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "870",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "244",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "159",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "564",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "310",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "938",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "1d12",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "f334",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranjan",
+      "active": "true",
+      "grades": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "9c6e",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "46d5",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "913",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranajn",
+      "active": "true",
+      "grades": [
+        2,
+        4.8,
+        4
+      ]
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "707909",
+      "name": "Niranjan",
+      "active": true,
+      "grades": [
+        3.3,
+        5,
+        3
+      ],
+      "yearsOld": 28,
+      "color": "black"
+    },
+    {
+      "id": "123",
+      "yearsOld": "29",
+      "color": "white",
+      "name": "niranjan",
+      "active": "true",
+      "grades": [
+        2,
+        4,
+        4
+      ]
+    }
+  ]
+}

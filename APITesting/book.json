@@ -1,0 +1,30 @@
+{
+ "Store":{
+  "book":[
+        {
+	"auth": "Rahul",
+	"category": "PF",
+	"price": "900",
+	"title": "CA Rahul"
+	},
+	{
+	"auth": "Aniket",
+	"category": "QA",
+	"price": "700",
+	"title": "QA Aniket"
+	},
+	{
+	"auth": "Anurag",
+	"category": "Anime",
+	"price": "1000",
+	"title": "Anime Anurag"
+	},
+	{
+	"auth": "Gagan",
+	"category": "Game",
+	"price": "100",
+	"title": "Gamer Gagan"
+	}
+     ]
+   }
+}
